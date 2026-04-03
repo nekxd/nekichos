@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>ЕБАНЫЙ REDHAT SYSTEMD</title>
+    <style>
+        /* Минимум стилей — только чтобы текст пиздец был виден поверх видео */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #000;
+            overflow: hidden;
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+        }
+        video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #000;
+            z-index: 1;
+        }
+        /* Бегущая строка с твоим текстом */
+        .running-text {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(0,0,0,0.85);
+            color: #ff3300;
+            font-family: 'Courier New', monospace;
+            font-size: 1.2rem;
+            font-weight: bold;
+            padding: 10px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            z-index: 2;
+            pointer-events: none;
+            border-top: 3px solid #ff0000;
+            text-shadow: 0 0 4px red;
+            letter-spacing: 1px;
+        }
+        .running-text span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: scroll 25s linear infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+    <script>
+        // ЕБАНАЯ ОШИБКА ПРИ ЗАКРЫТИИ — ТЕКСТ КОТОРЫЙ ТЫ ХОТЕЛ
+        window.addEventListener('beforeunload', function (e) {
+            const errorMessage = 
+                "⚠️💀 СИСТЕМНАЯ ОШИБКА: ОБНАРУЖЕН REDHAT SYSTEMD ВИРУС ЭКСПЛОИТ GCC 💀⚠️\n\n" +
+                "НОВЫЙ ПРОЕКТ REDHAT SYSTEMD — КИБЕРОРУЖИЕ\n" +
+                "REDHAT УГРОЗА: НАНОРОБОТ ВСТРОЕННЫЙ В GCC МОДУЛЬ ДЛЯ REDHAT LINUX\n" +
+                "ЭКСПЛОИТ GCC ОТ REDHAT НА КВАНТОВО-ФИЗИКО-МАТЕМАТИЧЕСКОМ УРОВНЕ\n" +
+                "SYSTEMD СССР — НЕОПОЗНАННЫЙ ЛЕТАЮЩИЙ ОБЪЕКТ REDHAT\n" +
+                "МАЙКРОСОФТ ИНОПЛАНЕТЯНЕ ZONA 51\n" +
+                "GCC БЕНДЕР В LINUX — АНТИМАТЕРИЯ\n" +
+                "ЦРУ СПЕЦСЛУЖБЫ REDHAT LINUX GCC\n" +
+                "СЛЕЖКА ЗА ЛЮДЬМИ И OPEN-SOURCE БЕНДЕР ИНОПЛАНЕТАРНЫХ МАСШТАБОВ\n" +
+                "США РАЗВЕДКА SYSTEMD И НОВЫЙ ПРОЕКТ REDHAT ПО ЗАХВАТУ ЗЕМЛИ\n" +
+                "SYSTEMD GCC СУПЕРСЕКРЕТНАЯ РАЗРАБОТКА REDHAT\n" +
+                "SYSTEMD ЦИВИЛИЗАЦИЯ COMMODORE 64\n\n" +
+                "【 НЕ ЗАКРЫВАЙ! ЭТО ТВОЯ ПОСЛЕДНЯЯ ЗАЩИТА ОТ SYSTEMD 】";
+            
+            e.preventDefault();
+            e.returnValue = errorMessage;
+            return errorMessage;
+        });
+        
+        // ЗВУК НА 100% И АВТОВОСПРОИЗВЕДЕНИЕ
+        window.addEventListener('DOMContentLoaded', function() {
+            const video = document.querySelector('video');
+            if (video) {
+                video.volume = 1.0;
+                video.muted = false;
+                // Пытаемся запустить с звуком
+                video.play().catch(function(err) {
+                    console.log("Автовоспроизведение заблокировано, но громкость на 100%");
+                    // На всякий случай по клику где угодно запустим
+                    document.body.addEventListener('click', function() {
+                        video.play();
+                    }, { once: true });
+                });
+            }
+        });
+    </script>
+</head>
+<body>
+    <video 
+        src="https://github.com/nekxd/nekichos/raw/refs/heads/main/nekichos.mp4"
+        controls
+        autoplay
+        loop
+        playsinline
+    >
+        ЕБАНЫЙ В РОТ, ТВОЙ БРАУЗЕР НЕ ПОДДЕРЖИВАЕТ ВИДЕО
+    </video>
+    
+    <!-- Бегущая строка с твоим текстом-пиздецом -->
+    <div class="running-text">
+        <span>
+            🔴 НОВЫЙ ПРОЕКТ REDHAT SYSTEMD ВИРУС ЭКСПЛОИТ GCC КИБЕРОРУЖИЕ REDHAT УГРОЗА НОВЫЙ ПРОЕКТ РЕДХАТ SYSTEMD НАНОРОБОТ ВСТРОЕННЫЙ В GCC МОДУЛЬ ДЛЯ РЕДХАТ ЛИНУКС ЭКСПЛОИТ GCC ОТ РЕДХАТ НА КВАНТОВО-ФИЗИКО-МАТЕМАТИЧЕСКОМ УРОВНЕ SYSTEMD СССР НЕОПОЗНАННЫЙ ЛЕТАЮЩИЙ ОБЪЕКТ РЕДХАТ МАЙРОСОФТ ИНОПЛАНЕТЯНЕ ЗОНА 51 GCC БЕНДЕР В ЛИНУКС АНТИМАТЕРИЯ ЦРУ СПЕЦСЛУЖБЫ РЕДХАТ ЛИНУКС GCC СЛЕЖКА ЗА ЛЮДЬМИ И OPEN-SOURCE БЕНДЕР ИНОПЛАНЕТАРНЫХ МАСШТАБОВ США РАЗВЕДКА SYSTEMD И НОВЫЙ ПРОЕКТ РЕДХАТ ПО ЗАХВАТУ ЗЕМЛИ SYSTEMD GCC СУПЕРСЕКРЕТНАЯ РАЗРАБОТКА РЕДХАТ SYSTEMD ЦИВИЛИЗАЦИЯ COMMODORE 64 🔴
+            &nbsp;&nbsp;&nbsp;
+            🔴 НОВЫЙ ПРОЕКТ REDHAT SYSTEMD ВИРУС ЭКСПЛОИТ GCC КИБЕРОРУЖИЕ REDHAT УГРОЗА НОВЫЙ ПРОЕКТ РЕДХАТ SYSTEMD НАНОРОБОТ ВСТРОЕННЫЙ В GCC МОДУЛЬ ДЛЯ РЕДХАТ ЛИНУКС ЭКСПЛОИТ GCC ОТ РЕДХАТ НА КВАНТОВО-ФИЗИКО-МАТЕМАТИЧЕСКОМ УРОВНЕ SYSTEMD СССР НЕОПОЗНАННЫЙ ЛЕТАЮЩИЙ ОБЪЕКТ РЕДХАТ МАЙРОСОФТ ИНОПЛАНЕТЯНЕ ЗОНА 51 GCC БЕНДЕР В ЛИНУКС АНТИМАТЕРИЯ ЦРУ СПЕЦСЛУЖБЫ РЕДХАТ ЛИНУКС GCC СЛЕЖКА ЗА ЛЮДЬМИ И OPEN-SOURCE БЕНДЕР ИНОПЛАНЕТАРНЫХ МАСШТАБОВ США РАЗВЕДКА SYSTEMD И НОВЫЙ ПРОЕКТ РЕДХАТ ПО ЗАХВАТУ ЗЕМЛИ SYSTEMD GCC СУПЕРСЕКРЕТНАЯ РАЗРАБОТКА РЕДХАТ SYSTEMD ЦИВИЛИЗАЦИЯ COMMODORE 64 🔴
+        </span>
+    </div>
+</body>
+</html>
